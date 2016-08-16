@@ -1,1 +1,1 @@
-Welcome to the bcdams-map wiki!
+http://www.tablesgenerator.com/markdown_tables
