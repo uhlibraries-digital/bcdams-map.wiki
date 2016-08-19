@@ -4,3 +4,12 @@ Fields identified as important for access by the Digital Asset Management System
 
 ## UHDL Crosswalk
 
+
+## UHDL Exceptions
+
+| UHDL Label         | Collection                                                                        | BCDAMS Field  |
+|--------------------|-----------------------------------------------------------------------------------|---------------|
+| Author             | [Ship of Fools Woodcuts](http://digital.lib.uh.edu/collection/p15195coll15)       | Contributor   |
+|   | []()  |   |
+|   | []()  |   |
+
