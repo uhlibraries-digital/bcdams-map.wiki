@@ -1,4 +1,4 @@
-Fields identified as important for access by the Digital Preservation Task Force (DPTF)
+Fields identified as important for preservation by the Digital Preservation Task Force (DPTF)
 
 ## Fields
 
@@ -14,4 +14,15 @@ Fields identified as important for access by the Digital Preservation Task Force
 
 ## UHDL Crosswalk
 
+| UHDL Label                                                                          | BCDAMS Label   |
+|-------------------------------------------------------------------------------------|----------------|
+| [Digital Collection](http://digital.lib.uh.edu/about/metadata#DigitalCollection)    | Collection     |
+| [Original Collection](http://digital.lib.uh.edu/about/metadata#OriginalCollection)  | Collection     |
+| [Repository](http://digital.lib.uh.edu/about/metadata#Repository)                   | Collection     |
+| [Creator](http://digital.lib.uh.edu/about/metadata#Creator)                         | Creator        |
+| []()  |   |
+| []()  |   |
+| []()  |   |
+| []()  |   |
+| []()  |   |
 
