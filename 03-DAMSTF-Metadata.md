@@ -12,6 +12,13 @@ Fields identified as important for access by the Digital Asset Management System
 
 ## UHDL Crosswalk
 
+| UHDL Label                                                                           | BCDAMS Field   |
+|--------------------------------------------------------------------------------------|----------------|
+| []()  |   |
+| []()  |   |
+| []()  |   |
+| []()  |   |
+| []()  |   |
 
 ## UHDL Exceptions
 
