@@ -31,7 +31,7 @@ Fields identified as important for preservation by the Digital Preservation Task
 
 ## UHDL Exceptions
 
-| UHDL Label         | Collection                                                                        | BCDAMS Label  |
+| UHDL Label         | Collection                                                                        | BCDAMS Field  |
 |--------------------|-----------------------------------------------------------------------------------|---------------|
 | Artist (LCNAF)     | [Ship of Fools Woodcuts](http://digital.lib.uh.edu/collection/p15195coll15)       | Creator       |
 | Author             | [Ship of Fools Woodcuts](http://digital.lib.uh.edu/collection/p15195coll15)       | Contributor   |
