@@ -2,6 +2,14 @@ Fields identified as important for access by the Digital Asset Management System
 
 ## Fields
 
+| Label        | Namespace  | Element      | URI                                     |
+|--------------|------------|--------------|-----------------------------------------|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
 ## UHDL Crosswalk
 
 
