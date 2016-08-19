@@ -1,0 +1,1 @@
+# BCDAMS Descriptive Metadata Working Group
