@@ -1,1 +1,1 @@
-# BCDAMS Descriptive Metadata Working Group (DMWG)
+# Descriptive Metadata Working Group (DMWG)
