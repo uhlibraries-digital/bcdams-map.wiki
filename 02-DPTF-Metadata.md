@@ -35,7 +35,6 @@ Fields identified as important for preservation by the Digital Preservation Task
 | UHDL Label         | Collection                                                                        | BCDAMS Field  |
 |--------------------|-----------------------------------------------------------------------------------|---------------|
 | Artist (LCNAF)     | [Ship of Fools Woodcuts](http://digital.lib.uh.edu/collection/p15195coll15)       | Creator       |
-| Author             | [Ship of Fools Woodcuts](http://digital.lib.uh.edu/collection/p15195coll15)       | Contributor   |
 | About the Date     | [Historic Texas Postcards](http://digital.lib.uh.edu/collection/p15195coll16)     | Description   |
 | Creator (Printer)  | [Historic Texas Postcards](http://digital.lib.uh.edu/collection/p15195coll16)     | Creator       |
 |   | []()  |   |
