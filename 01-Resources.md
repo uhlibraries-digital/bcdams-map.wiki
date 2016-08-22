@@ -10,6 +10,7 @@
 ### External
 * [DPLA MAP v4.0](https://dp.la/info/wp-content/uploads/2015/03/MAPv4.pdf)
 * [DCMI Terms](http://dublincore.org/documents/2012/06/14/dcmi-terms/)
+* [Europeana Data Model](http://pro.europeana.eu/page/edm-documentation)
 
 ## RMWG
 * [RightsStatements.org Statements](rightsstatements.org/page/1.0/)
