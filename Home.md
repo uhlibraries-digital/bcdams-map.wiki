@@ -23,9 +23,9 @@ The BCDAMS RMWG draws its members from the primary stakeholder departments for r
 ## Members
 * Julie Grob
 * Matt Richardson
-* Bethany Scott
+* Bethany Scott (SC Lead)
 * Emily Vinson
-* Anne Washington
+* Anne Washington (MDS Lead)
 
 ## Workspaces
 * [[04 Rights Metadata]]
