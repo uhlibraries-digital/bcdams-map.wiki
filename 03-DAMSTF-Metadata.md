@@ -27,6 +27,8 @@ Fields identified as important for access by the Digital Asset Management System
 | _[Subject.Time Period](http://digital.lib.uh.edu/about/metadata#SubjectTimePeriod)_  | _Time Period_      |
 | [Place of Creation](http://digital.lib.uh.edu/about/metadata#PlaceOfCreation)      | Place            |
 | [Subject.Geographic](http://digital.lib.uh.edu/about/metadata#SubjectGeographic)   | Place            |
+| _[Caption](http://digital.lib.uh.edu/about/metadata#Caption)_                          | _Note?_    |
+| _[Inscription](http://digital.lib.uh.edu/about/metadata#Inscription)_                  | _Note?_    |
 | [Donor](http://digital.lib.uh.edu/about/metadata#Donor)                            | Donor            |
 | [Subject.Topical](http://digital.lib.uh.edu/about/metadata#SubjectTopical)         | Subject          |
 | [Subject.Name](http://digital.lib.uh.edu/about/metadata#SubjectName)               | Subject          |
