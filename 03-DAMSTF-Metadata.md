@@ -9,6 +9,11 @@ Fields identified as important for access by the Digital Asset Management System
 | Contributor      | dcterms    | contributor  | http://purl.org/dc/terms/contributor  |
 | Time Period      | dcterms    | temporal     | http://purl.org/dc/terms/temporal     |
 | Place            | dcterms    | spatial      | http://purl.org/dc/terms/spatial      |
+| Note             | uhlib      | note         | /#note                                |
+| Donor            | dcterms    | provenance   | http://purl.org/dc/terms/provenance   |
+| Subject          | dcterms    | subject      | http://purl.org/dc/terms/subject      |
+|   |   |   |   |
+|   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
 
@@ -22,6 +27,11 @@ Fields identified as important for access by the Digital Asset Management System
 | _[Subject.Time Period](http://digital.lib.uh.edu/about/metadata#SubjectTimePeriod)_  | _Time Period_      |
 | [Place of Creation](http://digital.lib.uh.edu/about/metadata#PlaceOfCreation)      | Place            |
 | [Subject.Geographic](http://digital.lib.uh.edu/about/metadata#SubjectGeographic)   | Place            |
+| [Donor](http://digital.lib.uh.edu/about/metadata#Donor)                            | Donor            |
+| [Subject.Topical](http://digital.lib.uh.edu/about/metadata#SubjectTopical)         | Subject          |
+| [Subject.Name](http://digital.lib.uh.edu/about/metadata#SubjectName)               | Subject          |
+| []()  |   |
+| []()  |   |
 | []()  |   |
 | []()  |   |
 
