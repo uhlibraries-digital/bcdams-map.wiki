@@ -24,8 +24,8 @@ Fields identified as important for preservation by the Digital Preservation Task
 | [Date](http://digital.lib.uh.edu/about/metadata#Date)                                | Date           |
 | [Date (ISO 8601)](http://digital.lib.uh.edu/about/metadata#DateISO)                  | Date           |
 | [Description](http://digital.lib.uh.edu/about/metadata#Description)                  | Description    |
-| [Caption](http://digital.lib.uh.edu/about/metadata#Caption)                          | Description    |
-| [Inscription](http://digital.lib.uh.edu/about/metadata#Inscription)                  | Description    |
+| _[Caption](http://digital.lib.uh.edu/about/metadata#Caption)_                          | _Description?_    |
+| _[Inscription](http://digital.lib.uh.edu/about/metadata#Inscription)_                  | _Description?_    |
 | [Publisher](http://digital.lib.uh.edu/about/metadata#Publisher)                      | Publisher      |
 | [Use and Reproduction](http://digital.lib.uh.edu/about/metadata#UseAndReproduction)  | Rights         |
 | [Title](http://digital.lib.uh.edu/about/metadata#Title)                              | Title          |
