@@ -19,7 +19,7 @@ Fields identified as important for access by the Digital Asset Management System
 | [Alternative Title](http://digital.lib.uh.edu/about/metadata#AlternativeTitle)     | Alternate Title  |
 | Series Title                                                                       | Series Title     |
 | [Contributor](http://digital.lib.uh.edu/about/metadata#Contributor)                | Contributor      |
-_| [Subject.Time Period](http://digital.lib.uh.edu/about/metadata#SubjectTimePeriod)  | Time Period      |_
+| _[Subject.Time Period](http://digital.lib.uh.edu/about/metadata#SubjectTimePeriod)_  | _Time Period_      |
 | [Place of Creation](http://digital.lib.uh.edu/about/metadata#PlaceOfCreation)      | Place            |
 | [Subject.Geographic](http://digital.lib.uh.edu/about/metadata#SubjectGeographic)   | Place            |
 | []()  |   |
