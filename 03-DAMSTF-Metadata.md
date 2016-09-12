@@ -13,7 +13,7 @@ Fields identified as important for access by the Digital Asset Management System
 | Donor            | dcterms    | provenance   | http://purl.org/dc/terms/provenance          |
 | Subject          | dcterms    | subject      | http://purl.org/dc/terms/subject             |
 | Genre            | edm        | hasType      | http://www.europeana.eu/schemas/edm/hasType  |
-| Language         | dc         | language     | http://purl.org/dc/elements/1.1/language     |
+| Language         | dcterms    | language     | http://purl.org/dc/terms/language            |
 | Format           | dc         | format       | http://purl.org/dc/elements/1.1/format       |
 | Type             | dcterms    | type         | http://purl.org/dc/terms/type                |
 | Extent           | dcterms    | extent       | http://purl.org/dc/terms/extent              |
