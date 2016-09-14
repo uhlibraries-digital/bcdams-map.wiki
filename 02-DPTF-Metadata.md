@@ -2,16 +2,16 @@ Fields identified as important for preservation by the Digital Preservation Task
 
 ## Fields
 
-| Label  | Namespace  | Element  | URI  |
-|--------|------------|----------|------|
-| [Title](https://uhlibraries-digital.github.io/bcdams-map/#title)  | dcterms  | title  | http://purl.org/dc/terms/title |
-| [Creator](https://uhlibraries-digital.github.io/bcdams-map/#creator)  | dcterms  | creator  | http://purl.org/dc/terms/creator  |
-| [Date](https://uhlibraries-digital.github.io/bcdams-map/#date)  | dc  | date  | http://purl.org/dc/elements/1.1/date  |
-| [Description](https://uhlibraries-digital.github.io/bcdams-map/#description)  | dcterms  | description  | http://purl.org/dc/terms/description  |
-| [Publisher](https://uhlibraries-digital.github.io/bcdams-map/#publisher)  | dcterms  | publisher  | http://purl.org/dc/terms/publisher  |
-| [Collection](https://uhlibraries-digital.github.io/bcdams-map/#isPartOf)  | dcterms  | isPartOf  | http://purl.org/dc/terms/isPartOf  |
-| [Rights](https://uhlibraries-digital.github.io/bcdams-map/#rights)  | dc  | rights  | http://purl.org/dc/elements/1.1/rights  |
-| [Access Rights](https://uhlibraries-digital.github.io/bcdams-map/#accessRights)  | dcterms  | accessRights  | http://purl.org/dc/terms/accessRights  |
+| Label          | Namespace  | Element       | URI                                                             |
+|----------------|------------|---------------|-----------------------------------------------------------------|
+| Title          | dcterms    | title         | https://uhlibraries-digital.github.io/bcdams-map/#title         |
+| Creator        | dcterms    | creator       | https://uhlibraries-digital.github.io/bcdams-map/#creator       |
+| Date           | dc         | date          | https://uhlibraries-digital.github.io/bcdams-map/#date          |
+| Description    | dcterms    | description   | https://uhlibraries-digital.github.io/bcdams-map/#description   |
+| Publisher      | dcterms    | publisher     | https://uhlibraries-digital.github.io/bcdams-map/#publisher     |
+| Collection     | dcterms    | isPartOf      | https://uhlibraries-digital.github.io/bcdams-map/#isPartOf      |
+| Rights         | dc         | rights        | https://uhlibraries-digital.github.io/bcdams-map/#rights        |
+| Access Rights  | dcterms    | accessRights  | https://uhlibraries-digital.github.io/bcdams-map/#accessRights  |
 
 ## UHDL Crosswalk
 
