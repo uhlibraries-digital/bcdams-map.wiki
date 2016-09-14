@@ -5,13 +5,13 @@ Fields identified as important for preservation by the Digital Preservation Task
 | Label  | Namespace  | Element  | URI  |
 |--------|------------|----------|------|
 | [Title](https://uhlibraries-digital.github.io/bcdams-map/#title)  | dcterms  | title  | http://purl.org/dc/terms/title |
-| [Creator]()        | dcterms    | creator       | http://purl.org/dc/terms/creator        |
-| [Date]()           | dc         | date          | http://purl.org/dc/elements/1.1/date    |
-| [Description]()    | dcterms    | description   | http://purl.org/dc/terms/description    |
-| [Publisher]()      | dcterms    | publisher     | http://purl.org/dc/terms/publisher      |
-| [Collection]()     | dcterms    | isPartOf      | http://purl.org/dc/terms/isPartOf       |
-| [Rights]()         | dc         | rights        | http://purl.org/dc/elements/1.1/rights  |
-| [Access Rights]()  | dcterms    | accessRights  | http://purl.org/dc/terms/accessRights   |
+| [Creator](https://uhlibraries-digital.github.io/bcdams-map/#creator)  | dcterms  | creator  | http://purl.org/dc/terms/creator  |
+| [Date](https://uhlibraries-digital.github.io/bcdams-map/#date)  | dc  | date  | http://purl.org/dc/elements/1.1/date  |
+| [Description](https://uhlibraries-digital.github.io/bcdams-map/#description)  | dcterms  | description  | http://purl.org/dc/terms/description  |
+| [Publisher](https://uhlibraries-digital.github.io/bcdams-map/#publisher)  | dcterms  | publisher  | http://purl.org/dc/terms/publisher  |
+| [Collection](https://uhlibraries-digital.github.io/bcdams-map/#isPartOf)  | dcterms  | isPartOf  | http://purl.org/dc/terms/isPartOf  |
+| [Rights](https://uhlibraries-digital.github.io/bcdams-map/#rights)  | dc  | rights  | http://purl.org/dc/elements/1.1/rights  |
+| [Access Rights](https://uhlibraries-digital.github.io/bcdams-map/#accessRights)  | dcterms  | accessRights  | http://purl.org/dc/terms/accessRights  |
 
 ## UHDL Crosswalk
 
