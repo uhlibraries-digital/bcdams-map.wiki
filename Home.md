@@ -1,6 +1,6 @@
 # Descriptive Metadata Working Group (DMWG)
 
-The BCDAMS DMWG draws its members from the primary stakeholder departments for descriptive metadata: Metadata & Digitization Services (MDS) and Special Collections (SC). The DMWG will analyze current descriptive practice in the [University of Houston Digital Library](http://digital.lib.uh.edu) (UHDL) and develop a [Metadata Application Profile](https://uhlibraries-digital.github.io/bcdams-map/) for the [BCDAMS Project](https://github.com/uhlibraries-digital) building on the foundation established by the UHDL [Metadata Dictionary](http://digital.lib.uh.edu/about/metadata).
+The BCDAMS DMWG draws its members from the primary stakeholder departments for descriptive metadata: Metadata & Digitization Services (MDS) and Special Collections (SC). The DMWG will analyze current descriptive practice in the [University of Houston Digital Library](http://digital.lib.uh.edu) (UHDL) and develop a [Metadata Application Profile](https://uhlibraries-digital.github.io/bcdams-map/) for the [BCDAMS Project](https://github.com/uhlibraries-digital) building on the foundation established by the UHDL [Metadata Dictionary](http://digital.lib.uh.edu/about/metadata) and aligning closely with the [DPLA MAP](https://dp.la/info/developers/map/).
 
 ## Members
 * Lisa Cruces
