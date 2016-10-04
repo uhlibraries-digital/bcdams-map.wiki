@@ -11,6 +11,7 @@
 * [DCMI Terms](http://dublincore.org/documents/2012/06/14/dcmi-terms/)
 * [Europeana Data Model](http://pro.europeana.eu/page/edm-documentation)
 * [UNT Metadata Input Guidelines](https://www.library.unt.edu/digital-projects-unit/input-guidelines-descriptive-metadata)
+* [Hydra Predicate Decision Tree](https://docs.google.com/document/d/1oMvVlGuBwD5U1251oxNmTZn7WgkNTj6tF-k1hOYjnac/edit)
 
 # RMWG
 * [RightsStatements.org Statements](rightsstatements.org/page/1.0/)
