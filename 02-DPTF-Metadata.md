@@ -26,8 +26,8 @@ __"EAD (archdesc)" denotes collection level data__
 | [Date](http://digital.lib.uh.edu/about/metadata#Date)                                | Date          | did > unitdate  |   |
 | [Date (ISO 8601)](http://digital.lib.uh.edu/about/metadata#DateISO)                  | Date          | did > unitdate  |   |
 | [Description](http://digital.lib.uh.edu/about/metadata#Description)                  | Description   | scopecontent  |   |
-| _[Caption](http://digital.lib.uh.edu/about/metadata#Caption)_                          | _Description?_ _Note?_   | _n/a_  |   |
-| _[Inscription](http://digital.lib.uh.edu/about/metadata#Inscription)_                  | _Description?_ _Note?_   | _n/a_  |   |
+| [Caption](http://digital.lib.uh.edu/about/metadata#Caption)                          | Description   | _n/a_  |   |
+| [Inscription](http://digital.lib.uh.edu/about/metadata#Inscription)                  | Description   | _n/a_  |   |
 | [Publisher](http://digital.lib.uh.edu/about/metadata#Publisher)                      | Publisher     | _n/a_  |   |
 | [Use and Reproduction](http://digital.lib.uh.edu/about/metadata#UseAndReproduction)  | Rights        | userestrict  |   |
 | [Title](http://digital.lib.uh.edu/about/metadata#Title)                              | Title         | _n/a_  |   |
