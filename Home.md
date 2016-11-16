@@ -4,6 +4,7 @@ The BCDAMS DMWG draws its members from the primary stakeholder departments for d
 
 ## Members
 * Lisa Cruces
+* Diana Dulek
 * Matt Richardson
 * Bethany Scott (SC lead)
 * Anne Washington (MDS lead)
