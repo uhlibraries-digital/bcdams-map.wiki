@@ -39,9 +39,12 @@
 
 | UHDL Label         | Collection                                                                        | BCDAMS Field  |
 |--------------------|-----------------------------------------------------------------------------------|---------------|
-| About the Date     | [Historic Texas Postcards](http://digital.lib.uh.edu/collection/p15195coll16)     | Description   |
+| About the Date     | [Historic Texas Postcards](http://digital.lib.uh.edu/collection/p15195coll16)     | Description? Note?    |
 | Artist (LCNAF)     | [Ship of Fools Woodcuts](http://digital.lib.uh.edu/collection/p15195coll15)       | Creator       |
-| Author         	 | [Ship of Fools Woodcuts](http://digital.lib.uh.edu/collection/p15195coll15)  	 | Contributor?  |
+| Author             | [Ship of Fools Woodcuts](http://digital.lib.uh.edu/collection/p15195coll15)  	 | Contributor?  |
 | Creator (Printer)  | [Historic Texas Postcards](http://digital.lib.uh.edu/collection/p15195coll16)     | Creator       |
-| Scribe (Local) 	 | [Book of Hours](http://digital.lib.uh.edu/collection/reims)                  	 | Contributor   |
-| Printer        	 | [Shamrock Hotel](http://digital.lib.uh.edu/collection/sham)                  	 | Contributor   |
+| Scribe (Local)     | [Book of Hours](http://digital.lib.uh.edu/collection/reims)                  	 | Contributor   |
+| Printer            | [Shamrock Hotel](http://digital.lib.uh.edu/collection/sham)                  	 | Contributor   |
+| Grant Funding	     | [KUHT Highlights] (http://digital.lib.uh.edu/collection/p15195coll38)		 | Note		 |
+| Condition          | [KUHT Highlights] (http://digital.lib.uh.edu/collection/p15195coll38)		 | Format?	 |
+| Sound type	     | [KUHT Highlights] (http://digital.lib.uh.edu/collection/p15195coll38)		 | ???		 |
