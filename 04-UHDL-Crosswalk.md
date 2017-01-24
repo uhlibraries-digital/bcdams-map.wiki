@@ -11,26 +11,26 @@
 | [Creator](http://digital.lib.uh.edu/about/metadata#Creator) | [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | dcterms | creator |  |
 | [Date](http://digital.lib.uh.edu/about/metadata#Date) | [Date](https://uhlibraries-digital.github.io/bcdams-map#date) | dc | date |  |
 | [Date (ISO 8601)](http://digital.lib.uh.edu/about/metadata#DateISO) | [Date](https://uhlibraries-digital.github.io/bcdams-map#date) | dc | date |  |
-| [Description](http://digital.lib.uh.edu/about/metadata#Description) | Description | dcterms | description |  |
-| [Caption](http://digital.lib.uh.edu/about/metadata#Caption) | Description | dcterms | description |  |
-| [Inscription](http://digital.lib.uh.edu/about/metadata#Inscription) | Description | dcterms | description |  |
-| [Original Item Extent](http://digital.lib.uh.edu/about/metadata#OriginalItemExtent ) | Extent | dcterms | extent |  |
-| [Physical Description](http://digital.lib.uh.edu/about/metadata#PhysicalDescription) | Format | dc | format |  |
-| [Genre](http://digital.lib.uh.edu/about/metadata#Genre) | Genre | edm | hasType |  |
-| [Language](http://digital.lib.uh.edu/about/metadata#Language) | Language | dcterms | language |  |
-| [Language Code (ISO 639.2)](http://digital.lib.uh.edu/about/metadata#LanguageCode) | Language | dcterms | language |  |
-| _n/a_ | Note | uhlib | note |  |
-| [Place of Creation](http://digital.lib.uh.edu/about/metadata#PlaceOfCreation) | Place | dcterms | spatial |  |
-| [Subject.Geographic](http://digital.lib.uh.edu/about/metadata#SubjectGeographic) | Place | dcterms | spatial |  |
-| [Publisher](http://digital.lib.uh.edu/about/metadata#Publisher) | Publisher | dcterms | publisher |  |
-| [Use and Reproduction](http://digital.lib.uh.edu/about/metadata#UseAndReproduction) | Rights | dc | rights |  |
+| [Description](http://digital.lib.uh.edu/about/metadata#Description) | [Description](https://uhlibraries-digital.github.io/bcdams-map#description) | dcterms | description |  |
+| [Caption](http://digital.lib.uh.edu/about/metadata#Caption) | [Description](https://uhlibraries-digital.github.io/bcdams-map#description) | dcterms | description |  |
+| [Inscription](http://digital.lib.uh.edu/about/metadata#Inscription) | [Description](https://uhlibraries-digital.github.io/bcdams-map#description) | dcterms | description |  |
+| [Original Item Extent](http://digital.lib.uh.edu/about/metadata#OriginalItemExtent ) | [Extent](https://uhlibraries-digital.github.io/bcdams-map#extent) | dcterms | extent |  |
+| [Physical Description](http://digital.lib.uh.edu/about/metadata#PhysicalDescription) | [Format](https://uhlibraries-digital.github.io/bcdams-map#format) | dc | format |  |
+| [Genre](http://digital.lib.uh.edu/about/metadata#Genre) | [Genre](https://uhlibraries-digital.github.io/bcdams-map#hasType) | edm | hasType |  |
+| [Language](http://digital.lib.uh.edu/about/metadata#Language) | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
+| [Language Code (ISO 639.2)](http://digital.lib.uh.edu/about/metadata#LanguageCode) | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
+| _n/a_ | [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | uhlib | note |  |
+| [Place of Creation](http://digital.lib.uh.edu/about/metadata#PlaceOfCreation) | [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | dcterms | spatial |  |
+| [Subject.Geographic](http://digital.lib.uh.edu/about/metadata#SubjectGeographic) | [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | dcterms | spatial |  |
+| [Publisher](http://digital.lib.uh.edu/about/metadata#Publisher) | [Publisher](https://uhlibraries-digital.github.io/bcdams-map#publisher) | dcterms | publisher |  |
+| [Use and Reproduction](http://digital.lib.uh.edu/about/metadata#UseAndReproduction) | [Rights](https://uhlibraries-digital.github.io/bcdams-map#rights) | dc | rights |  |
 | Series Title | Series Title | bf | series |  |
-| [Subject.Topical](http://digital.lib.uh.edu/about/metadata#SubjectTopical) | Subject | dcterms | subject |  |
-| [Subject.Name](http://digital.lib.uh.edu/about/metadata#SubjectName) | Subject | dcterms | subject |  |
-| [Title](http://digital.lib.uh.edu/about/metadata#Title) | Title | dcterms | title |  |
-| [Subject.Time Period](http://digital.lib.uh.edu/about/metadata#SubjectTimePeriod) | Time Period | dcterms | temporal |  |
-| [Type (DCMI)](http://digital.lib.uh.edu/about/metadata#Type) | Type | dc | type |  |
-| [Donor](http://digital.lib.uh.edu/about/metadata#Donor) | Donor | dcterms | provenance |  |
+| [Subject.Topical](http://digital.lib.uh.edu/about/metadata#SubjectTopical) | [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject |  |
+| [Subject.Name](http://digital.lib.uh.edu/about/metadata#SubjectName) | [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject |  |
+| [Title](http://digital.lib.uh.edu/about/metadata#Title) | [Title](https://uhlibraries-digital.github.io/bcdams-map#title) | dcterms | title |  |
+| [Subject.Time Period](http://digital.lib.uh.edu/about/metadata#SubjectTimePeriod) | [Time Period](https://uhlibraries-digital.github.io/bcdams-map#temporal) | dcterms | temporal |  |
+| [Type (DCMI)](http://digital.lib.uh.edu/about/metadata#Type) | [Type](https://uhlibraries-digital.github.io/bcdams-map#type) | dc | type |  |
+| [Donor](http://digital.lib.uh.edu/about/metadata#Donor) | [Donor](https://uhlibraries-digital.github.io/bcdams-map#provenance) | dcterms | provenance |  |
 
 
 ## UHDL Exceptions
