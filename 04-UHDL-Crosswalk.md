@@ -2,6 +2,7 @@
 
 | UHDL Label | BCDAMS Field | Namespace | Element | Vocab | 
 |------------|--------------|-----------|---------|-------|
+| _n/a_ | [Access Rights](https://uhlibraries-digital.github.io/bcdams-map#accessRights) | dcterms | accessRights |  |
 | [Alternative Title](http://digital.lib.uh.edu/about/metadata#AlternativeTitle) | [Alternate Title](https://uhlibraries-digital.github.io/bcdams-map#alternative) | dcterms | alternative |  |
 | _n/a_ | ArchivesSpace URI | uhlib | aSpaceUri |  |
 | [Digital Collection](http://digital.lib.uh.edu/about/metadata#DigitalCollection) | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
@@ -17,6 +18,7 @@
 | [Original Item Extent](http://digital.lib.uh.edu/about/metadata#OriginalItemExtent ) | [Extent](https://uhlibraries-digital.github.io/bcdams-map#extent) | dcterms | extent |  |
 | [Physical Description](http://digital.lib.uh.edu/about/metadata#PhysicalDescription) | [Format](https://uhlibraries-digital.github.io/bcdams-map#format) | dc | format |  |
 | [Genre](http://digital.lib.uh.edu/about/metadata#Genre) | [Genre](https://uhlibraries-digital.github.io/bcdams-map#hasType) | edm | hasType |  |
+| _n/a_ | [Identifier](https://uhlibraries-digital.github.io/bcdams-map#identifier) | dcterms | identifier |  |
 | [Language](http://digital.lib.uh.edu/about/metadata#Language) | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
 | [Language Code (ISO 639.2)](http://digital.lib.uh.edu/about/metadata#LanguageCode) | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
 | _n/a_ | [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | uhlib | note |  |
