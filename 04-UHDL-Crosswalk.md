@@ -6,6 +6,7 @@ __"EAD (archdesc)" denotes collection level data__
 | UHDL Label                                                                            | BCDAMS Field     | EAD (archdesc)| ASpace  |
 |---------------------------------------------------------------------------------------|------------------|-------------|----|
 | [Alternative Title](http://digital.lib.uh.edu/about/metadata#AlternativeTitle)        | Alternate Title  |   			 | |
+| [Digital Collection](http://digital.lib.uh.edu/about/metadata#DigitalCollection) | Collection  					 |  | |
 | [Original Collection](http://digital.lib.uh.edu/about/metadata#OriginalCollection)    | Collection  	  | did > unittitle |  |
 | [Repository](http://digital.lib.uh.edu/about/metadata#Repository)                     | Collection      | did > repository |  |
 | [Contributor](http://digital.lib.uh.edu/about/metadata#Contributor)                   | Contributor      |   |   |
@@ -44,4 +45,3 @@ __"EAD (archdesc)" denotes collection level data__
 | Creator (Printer)  | [Historic Texas Postcards](http://digital.lib.uh.edu/collection/p15195coll16)     | Creator       |
 | Scribe (Local) 	 | [Book of Hours](http://digital.lib.uh.edu/collection/reims)                  	 | Contributor   |
 | Printer        	 | [Shamrock Hotel](http://digital.lib.uh.edu/collection/sham)                  	 | Contributor   |
-| [Digital Collection](http://digital.lib.uh.edu/about/metadata#DigitalCollection) |   					 | _deprecated_  |
