@@ -21,7 +21,7 @@
 | _n/a_ | [Identifier](https://uhlibraries-digital.github.io/bcdams-map#identifier) | dcterms | identifier |  |
 | [Language](http://digital.lib.uh.edu/about/metadata#Language) | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
 | [Language Code (ISO 639.2)](http://digital.lib.uh.edu/about/metadata#LanguageCode) | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
-| _n/a_ | [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | uhlib | note |  |
+| Note | [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | uhlib | note |  |
 | [Place of Creation](http://digital.lib.uh.edu/about/metadata#PlaceOfCreation) | [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | dcterms | spatial |  |
 | [Subject.Geographic](http://digital.lib.uh.edu/about/metadata#SubjectGeographic) | [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | dcterms | spatial |  |
 | [Publisher](http://digital.lib.uh.edu/about/metadata#Publisher) | [Publisher](https://uhlibraries-digital.github.io/bcdams-map#publisher) | dcterms | publisher |  |
