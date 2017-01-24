@@ -3,6 +3,7 @@
 | UHDL Label | BCDAMS Field | Namespace | Element | Vocab | 
 |------------|--------------|-----------|---------|-------|
 | [Alternative Title](http://digital.lib.uh.edu/about/metadata#AlternativeTitle) | [Alternate Title](https://uhlibraries-digital.github.io/bcdams-map#alternative) | dcterms | alternative |  |
+| _n/a_ | ArchivesSpace URI | uhlib | aSpaceUri |  |
 | [Digital Collection](http://digital.lib.uh.edu/about/metadata#DigitalCollection) | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
 | [Original Collection](http://digital.lib.uh.edu/about/metadata#OriginalCollection) | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
 | [Repository](http://digital.lib.uh.edu/about/metadata#Repository) | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
@@ -18,6 +19,7 @@
 | [Genre](http://digital.lib.uh.edu/about/metadata#Genre) | Genre | edm | hasType |  |
 | [Language](http://digital.lib.uh.edu/about/metadata#Language) | Language | dcterms | language |  |
 | [Language Code (ISO 639.2)](http://digital.lib.uh.edu/about/metadata#LanguageCode) | Language | dcterms | language |  |
+| _n/a_ | Note | uhlib | note |  |
 | [Place of Creation](http://digital.lib.uh.edu/about/metadata#PlaceOfCreation) | Place | dcterms | spatial |  |
 | [Subject.Geographic](http://digital.lib.uh.edu/about/metadata#SubjectGeographic) | Place | dcterms | spatial |  |
 | [Publisher](http://digital.lib.uh.edu/about/metadata#Publisher) | Publisher | dcterms | publisher |  |
