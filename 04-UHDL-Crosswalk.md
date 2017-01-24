@@ -26,7 +26,7 @@
 | [Subject.Geographic](http://digital.lib.uh.edu/about/metadata#SubjectGeographic) | [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | dcterms | spatial |  |
 | [Publisher](http://digital.lib.uh.edu/about/metadata#Publisher) | [Publisher](https://uhlibraries-digital.github.io/bcdams-map#publisher) | dcterms | publisher |  |
 | [Use and Reproduction](http://digital.lib.uh.edu/about/metadata#UseAndReproduction) | [Rights](https://uhlibraries-digital.github.io/bcdams-map#rights) | dc | rights |  |
-| Series Title | Series Title | bf | series |  |
+| Series Title | [Series Title](https://uhlibraries-digital.github.io/bcdams-map#series) | bf | series |  |
 | [Subject.Topical](http://digital.lib.uh.edu/about/metadata#SubjectTopical) | [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject |  |
 | [Subject.Name](http://digital.lib.uh.edu/about/metadata#SubjectName) | [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject |  |
 | [Title](http://digital.lib.uh.edu/about/metadata#Title) | [Title](https://uhlibraries-digital.github.io/bcdams-map#title) | dcterms | title |  |
