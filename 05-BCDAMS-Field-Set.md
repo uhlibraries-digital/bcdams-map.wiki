@@ -1,0 +1,33 @@
+## BCDAMS Field Set
+
+| BCDAMS Field | Namespace | Element | Vocab | 
+|--------------|-----------|---------|-------|
+| [Access Rights](https://uhlibraries-digital.github.io/bcdams-map#accessRights) | dcterms | accessRights |  |
+| [Alternate Title](https://uhlibraries-digital.github.io/bcdams-map#alternative) | dcterms | alternative |  |
+| ArchivesSpace URI | uhlib | aSpaceUri |  |
+| [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
+| [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | dcterms | contributor |  |
+| [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | dcterms | creator |  |
+| [Date](https://uhlibraries-digital.github.io/bcdams-map#date) | dc | date | EDTF  |
+| [Description](https://uhlibraries-digital.github.io/bcdams-map#description) | dcterms | description |  |
+| [Extent](https://uhlibraries-digital.github.io/bcdams-map#extent) | dcterms | extent |  |
+| [Format](https://uhlibraries-digital.github.io/bcdams-map#format) | dc | format |  |
+| [Genre](https://uhlibraries-digital.github.io/bcdams-map#hasType) | edm | hasType |  |
+| [Identifier](https://uhlibraries-digital.github.io/bcdams-map#identifier) | dcterms | identifier |  |
+| [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
+| [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | uhlib | note |  |
+| [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | dcterms | spatial |  |
+| [Publisher](https://uhlibraries-digital.github.io/bcdams-map#publisher) | dcterms | publisher |  |
+| [Rights](https://uhlibraries-digital.github.io/bcdams-map#rights) | dc | rights |  |
+| [Series Title](https://uhlibraries-digital.github.io/bcdams-map#series) | bf | hasSeries |  |
+| [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject |  |
+| [Title](https://uhlibraries-digital.github.io/bcdams-map#title) | dcterms | title |  |
+| [Time Period](https://uhlibraries-digital.github.io/bcdams-map#temporal) | dcterms | temporal |  |
+| [Type](https://uhlibraries-digital.github.io/bcdams-map#type) | dc | type | DCMI |
+| [Donor](https://uhlibraries-digital.github.io/bcdams-map#provenance) | dcterms | provenance |  |
+
+## Proposed fields
+
+| BCDAMS Field | Namespace | Element | Vocab | 
+|--------------|-----------|---------|-------|
+| Place of Creation | bf | [providerPlace](http://bibframe.org/vocab/providerPlace.html) |  |
