@@ -14,8 +14,8 @@ The BCDAMS DMWG draws its members from the primary stakeholder departments for d
 ## Workspaces
 * [[02 DPTF Metadata]]
 * [[03 DAMSTF Metadata]]
-* [[]]
-* [[]]
+* [[04 UHDL Crosswalk]]
+* [[05 BCDAMS Element Set]]
 
 -----
 
