@@ -6,8 +6,8 @@
 | [Alternate Title](https://uhlibraries-digital.github.io/bcdams-map#alternative) | dcterms | alternative |  |
 | ArchivesSpace URI | uhlib | aSpaceUri |  |
 | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
-| [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | dcterms | contributor |  |
-| [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | dcterms | creator |  |
+| [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | dcterms | contributor | Cedar:Agent |
+| [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | dcterms | creator | Cedar:Agent |
 | [Date](https://uhlibraries-digital.github.io/bcdams-map#date) | dc | date | [EDTF](https://www.loc.gov/standards/datetime/)  |
 | [Description](https://uhlibraries-digital.github.io/bcdams-map#description) | dcterms | description |  |
 | [Extent](https://uhlibraries-digital.github.io/bcdams-map#extent) | dcterms | extent |  |
@@ -16,15 +16,15 @@
 | [Identifier](https://uhlibraries-digital.github.io/bcdams-map#identifier) | dcterms | identifier |  |
 | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
 | [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | uhlib | note |  |
-| [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | dcterms | spatial |  |
+| [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | dcterms | spatial | Cedar:Place |
 | [Publisher](https://uhlibraries-digital.github.io/bcdams-map#publisher) | dcterms | publisher |  |
 | [Rights](https://uhlibraries-digital.github.io/bcdams-map#rights) | dc | rights |  |
 | [Series Title](https://uhlibraries-digital.github.io/bcdams-map#series) | bf | hasSeries |  |
-| [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject |  |
+| [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject | Cedar:Agent, Cedar:Concept, Cedar:Place |
 | [Title](https://uhlibraries-digital.github.io/bcdams-map#title) | dcterms | title |  |
 | [Time Period](https://uhlibraries-digital.github.io/bcdams-map#temporal) | dcterms | temporal |  |
 | [Type](https://uhlibraries-digital.github.io/bcdams-map#type) | dc | type | [DCMI] (http://dublincore.org/documents/2000/07/11/dcmi-type-vocabulary/) |
-| [Donor](https://uhlibraries-digital.github.io/bcdams-map#provenance) | dcterms | provenance |  |
+| [Donor](https://uhlibraries-digital.github.io/bcdams-map#provenance) | dcterms | provenance | Cedar:Agent |
 
 ## Proposed fields
 
