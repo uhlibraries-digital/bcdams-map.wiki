@@ -17,7 +17,7 @@
 | [Inscription](http://digital.lib.uh.edu/about/metadata#Inscription) | [Description](https://uhlibraries-digital.github.io/bcdams-map#description) | dcterms | description |  |
 | [Original Item Extent](http://digital.lib.uh.edu/about/metadata#OriginalItemExtent ) | [Extent](https://uhlibraries-digital.github.io/bcdams-map#extent) | dcterms | extent |  |
 | [Physical Description](http://digital.lib.uh.edu/about/metadata#PhysicalDescription) | [Format](https://uhlibraries-digital.github.io/bcdams-map#format) | dc | format |  |
-| [Genre](http://digital.lib.uh.edu/about/metadata#Genre) | [Genre](https://uhlibraries-digital.github.io/bcdams-map#hasType) | edm | hasType |  |
+| [Genre (AAT)](http://digital.lib.uh.edu/about/metadata#Genre) | [Genre](https://uhlibraries-digital.github.io/bcdams-map#hasType) | edm | hasType |  |
 | _n/a_ | [Identifier](https://uhlibraries-digital.github.io/bcdams-map#identifier) | dcterms | identifier |  |
 | [Language](http://digital.lib.uh.edu/about/metadata#Language) | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
 | [Language Code (ISO 639.2)](http://digital.lib.uh.edu/about/metadata#LanguageCode) | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
