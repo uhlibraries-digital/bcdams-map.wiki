@@ -8,11 +8,11 @@
 | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
 | [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | dcterms | contributor |  |
 | [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | dcterms | creator |  |
-| [Date](https://uhlibraries-digital.github.io/bcdams-map#date) | dc | date | EDTF  |
+| [Date](https://uhlibraries-digital.github.io/bcdams-map#date) | dc | date | [EDTF](https://www.loc.gov/standards/datetime/)  |
 | [Description](https://uhlibraries-digital.github.io/bcdams-map#description) | dcterms | description |  |
 | [Extent](https://uhlibraries-digital.github.io/bcdams-map#extent) | dcterms | extent |  |
 | [Format](https://uhlibraries-digital.github.io/bcdams-map#format) | dc | format |  |
-| [Genre](https://uhlibraries-digital.github.io/bcdams-map#hasType) | edm | hasType |  |
+| [Genre](https://uhlibraries-digital.github.io/bcdams-map#hasType) | edm | hasType | [AAT](http://www.getty.edu/research/tools/vocabularies/aat/) |
 | [Identifier](https://uhlibraries-digital.github.io/bcdams-map#identifier) | dcterms | identifier |  |
 | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | dcterms | language |  |
 | [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | uhlib | note |  |
