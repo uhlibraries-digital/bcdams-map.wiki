@@ -14,6 +14,8 @@ The BCDAMS DMWG draws its members from the primary stakeholder departments for d
 ## Workspaces
 * [[02 DPTF Metadata]]
 * [[03 DAMSTF Metadata]]
+* [[]]
+* [[]]
 
 -----
 
@@ -29,4 +31,4 @@ The BCDAMS RMWG draws its members from the primary stakeholder departments for r
 * Anne Washington (MDS Lead)
 
 ## Workspaces
-* [[04 Rights Metadata]]
+* [[06 Rights Metadata]]
