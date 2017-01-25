@@ -28,6 +28,6 @@
 
 ## Proposed fields
 
-| BCDAMS Field | Namespace | Element | Vocab | 
+| BCDAMS Label | Namespace | Element | Vocab | 
 |--------------|-----------|---------|-------|
 | Place of Creation | bf | [providerPlace](http://bibframe.org/vocab/providerPlace.html) |  |
