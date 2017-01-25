@@ -1,6 +1,6 @@
-## BCDAMS Field Set
+## BCDAMS Element Set
 
-| BCDAMS Field | Namespace | Element | Vocab | 
+| BCDAMS Label | Namespace | Element | Vocab | 
 |--------------|-----------|---------|-------|
 | [Access Rights](https://uhlibraries-digital.github.io/bcdams-map#accessRights) | dcterms | accessRights |  |
 | [Alternate Title](https://uhlibraries-digital.github.io/bcdams-map#alternative) | dcterms | alternative |  |
