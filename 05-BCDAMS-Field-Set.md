@@ -23,7 +23,7 @@
 | [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject |  |
 | [Title](https://uhlibraries-digital.github.io/bcdams-map#title) | dcterms | title |  |
 | [Time Period](https://uhlibraries-digital.github.io/bcdams-map#temporal) | dcterms | temporal |  |
-| [Type](https://uhlibraries-digital.github.io/bcdams-map#type) | dc | type | DCMI |
+| [Type](https://uhlibraries-digital.github.io/bcdams-map#type) | dc | type | [DCMI] (http://dublincore.org/documents/2000/07/11/dcmi-type-vocabulary/) |
 | [Donor](https://uhlibraries-digital.github.io/bcdams-map#provenance) | dcterms | provenance |  |
 
 ## Proposed fields
