@@ -4,7 +4,7 @@
 |--------------|-----------|---------|-------|
 | [Access Rights](https://uhlibraries-digital.github.io/bcdams-map#accessRights) | dcterms | accessRights |  |
 | [Alternate Title](https://uhlibraries-digital.github.io/bcdams-map#alternative) | dcterms | alternative |  |
-| ArchivesSpace URI | uhlib | aSpaceUri |  |
+| [ArchivesSpace URI](https://uhlibraries-digital.github.io/bcdams-map#aSpaceUri) | uhlib | aSpaceUri |  |
 | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
 | [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | dcterms | contributor | Cedar:Agent |
 | [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | dcterms | creator | Cedar:Agent |
