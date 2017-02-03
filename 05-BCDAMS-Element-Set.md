@@ -4,7 +4,7 @@
 |--------------|-----------|---------|-------|
 | [Access Rights](https://uhlibraries-digital.github.io/bcdams-map#accessRights) | dcterms | accessRights |  |
 | [Alternate Title](https://uhlibraries-digital.github.io/bcdams-map#alternative) | dcterms | alternative |  |
-| [ArchivesSpace URI](https://uhlibraries-digital.github.io/bcdams-map#aSpaceUri) | uhlib | aSpaceUri |  |
+| [ArchivesSpace URI](https://uhlibraries-digital.github.io/bcdams-map#aSpaceUri) | uhlib | aSpaceUri | propose changing this to ArchivesSpace Identifier (archivesSpaceIdentifier) |
 | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
 | [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | dcterms | contributor | [Cedar:Agent](https://id.lib.uh.edu/ark:/84475/au58708x76f) |
 | [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | dcterms | creator | [Cedar:Agent](https://id.lib.uh.edu/ark:/84475/au58708x76f) |
@@ -19,7 +19,7 @@
 | [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | dcterms | spatial | [Cedar:Place](https://id.lib.uh.edu/ark:/84475/au9146r1446) |
 | [Publisher](https://uhlibraries-digital.github.io/bcdams-map#publisher) | dcterms | publisher |  |
 | [Rights](https://uhlibraries-digital.github.io/bcdams-map#rights) | dc | rights |  |
-| [Series Title](https://uhlibraries-digital.github.io/bcdams-map#series) | bf | hasSeries |  |
+| [Series Title](https://uhlibraries-digital.github.io/bcdams-map#series) | bf | hasSeries | update predicate for BF 2.0 |
 | [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject | [Cedar:Agent](https://id.lib.uh.edu/ark:/84475/au58708x76f), [Cedar:Concept](https://id.lib.uh.edu/ark:/84475/au0477sn120), [Cedar:Place](https://id.lib.uh.edu/ark:/84475/au9146r1446) |
 | [Title](https://uhlibraries-digital.github.io/bcdams-map#title) | dcterms | title |  |
 | [Time Period](https://uhlibraries-digital.github.io/bcdams-map#temporal) | dcterms | temporal | Cedar:TimePeriod |
