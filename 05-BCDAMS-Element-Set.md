@@ -31,3 +31,4 @@
 | BCDAMS Label | Namespace | Element | Vocab | 
 |--------------|-----------|---------|-------|
 | Place of Creation | bf | [providerPlace](http://bibframe.org/vocab/providerPlace.html) |  |
+| Preservation Identifier | uhlib | preservationId |  |
