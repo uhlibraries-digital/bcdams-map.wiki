@@ -2,7 +2,7 @@
 
 | BCDAMS Label | Namespace | Element | Vocab / Note | 
 |--------------|-----------|---------|-------|
-| [Access Rights](https://uhlibraries-digital.github.io/bcdams-map#accessRights) | dcterms | accessRights |  |
+| [Access Rights](https://uhlibraries-digital.github.io/bcdams-map#accessRights) | dcterms | accessRights | _post-publication_ |
 | [Alternate Title](https://uhlibraries-digital.github.io/bcdams-map#alternative) | dcterms | alternative |  |
 | [ArchivesSpace URI](https://uhlibraries-digital.github.io/bcdams-map#aSpaceUri) | uhlib | aSpaceUri | propose changing this to ArchivesSpace Identifier (archivesSpaceIdentifier) |
 | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
