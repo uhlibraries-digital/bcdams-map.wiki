@@ -23,7 +23,7 @@
 | [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject | [Cedar:Agent](https://id.lib.uh.edu/ark:/84475/au58708x76f), [Cedar:Concept](https://id.lib.uh.edu/ark:/84475/au0477sn120) |
 | [Title](https://uhlibraries-digital.github.io/bcdams-map#title) | dcterms | title |  |
 | [Time Period](https://uhlibraries-digital.github.io/bcdams-map#temporal) | dcterms | temporal | Cedar:TimePeriod |
-| [Type](https://uhlibraries-digital.github.io/bcdams-map#type) | dc | type | [DCMI](http://dublincore.org/documents/2000/07/11/dcmi-type-vocabulary/): Still Image, Moving Image, Document, Sound |
+| [Type](https://uhlibraries-digital.github.io/bcdams-map#type) | dc | type | [DCMI](http://dublincore.org/documents/2000/07/11/dcmi-type-vocabulary/) |
 | [Donor](https://uhlibraries-digital.github.io/bcdams-map#provenance) | dcterms | provenance | [Cedar:Agent](https://id.lib.uh.edu/ark:/84475/au58708x76f) |
 
 ## Proposed fields
