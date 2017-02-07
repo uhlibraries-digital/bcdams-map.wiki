@@ -4,7 +4,7 @@
 |--------------|-----------|---------|-------|
 | [Access Rights](https://uhlibraries-digital.github.io/bcdams-map#accessRights) | dcterms | accessRights | Primarily post-publication but keep production roles in mind. |
 | [Alternate Title](https://uhlibraries-digital.github.io/bcdams-map#alternative) | dcterms | alternative |  |
-| [ArchivesSpace URI](https://uhlibraries-digital.github.io/bcdams-map#aSpaceUri) | uhlib | aSpaceUri | propose changing this to ArchivesSpace Identifier (archivesSpaceIdentifier). Is this the production identifier or a link back to finding aid? |
+| [ArchivesSpace URI](https://uhlibraries-digital.github.io/bcdams-map#aSpaceUri) | uhlib | aSpaceUri |  |
 | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf | Do we include curated collections and repositories in this field? |
 | [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | dcterms | contributor | [Cedar:Agent](https://id.lib.uh.edu/ark:/84475/au58708x76f) How do we handle roles? MARC Relators |
 | [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | dcterms | creator | [Cedar:Agent](https://id.lib.uh.edu/ark:/84475/au58708x76f) |
