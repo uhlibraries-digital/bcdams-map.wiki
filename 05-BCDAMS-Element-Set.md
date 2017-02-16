@@ -19,7 +19,7 @@
 | [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | dcterms | spatial | [Cedar:Place](https://id.lib.uh.edu/ark:/84475/au9146r1446) |
 | [Publisher](https://uhlibraries-digital.github.io/bcdams-map#publisher) | dcterms | publisher |  |
 | [Rights](https://uhlibraries-digital.github.io/bcdams-map#rights) | dc | rights | Public Domain, In Copyright, Rights Undetermined, Copyright Holder Unidentifiable |
-| [Series Title](https://uhlibraries-digital.github.io/bcdams-map#series) | bf | hasSeries | update predicate for BF 2.0 |
+| [Series Title](https://uhlibraries-digital.github.io/bcdams-map#series) | bf | hasSeries | update predicate for BF 2.0 [partOf](http://id.loc.gov/ontologies/bibframe.html#p_partOf) |
 | [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | dcterms | subject | [Cedar:Agent](https://id.lib.uh.edu/ark:/84475/au58708x76f), [Cedar:Concept](https://id.lib.uh.edu/ark:/84475/au0477sn120) |
 | [Title](https://uhlibraries-digital.github.io/bcdams-map#title) | dcterms | title |  |
 | [Time Period](https://uhlibraries-digital.github.io/bcdams-map#temporal) | dcterms | temporal | Cedar:TimePeriod |
