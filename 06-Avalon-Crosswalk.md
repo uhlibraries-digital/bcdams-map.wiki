@@ -8,10 +8,10 @@
 | Other Identifier | [Identifier](https://uhlibraries-digital.github.io/bcdams-map#identifier) | relatedItem@type="original"/identifier |
 | **Title** | **[Title](https://uhlibraries-digital.github.io/bcdams-map#title)** | titleInfo/title |
 | Creator | [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | name@usage="primary"/namePart (role/roleTerm set to "Creator") |
-| [Original Collection](http://digital.lib.uh.edu/about/metadata#OriginalCollection) | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
-| [Repository](http://digital.lib.uh.edu/about/metadata#Repository) | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | dcterms | isPartOf |  |
-| [Contributor](http://digital.lib.uh.edu/about/metadata#Contributor) | [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | dcterms | contributor |  |
-| [Creator](http://digital.lib.uh.edu/about/metadata#Creator) | [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | dcterms | creator |  |
+| Contributor | [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | name/namePart (role/roleTerm set to "Contributor") |
+| Genre | [Genre](https://uhlibraries-digital.github.io/bcdams-map#hasType) | genre |
+| Publisher | [Publisher](https://uhlibraries-digital.github.io/bcdams-map#publisher) | originInfo/publisher |
+| Date Created | _N/A_ | originInfo/dateCreated@encoding=”edtf”  |
 | [Date](http://digital.lib.uh.edu/about/metadata#Date) | [Date](https://uhlibraries-digital.github.io/bcdams-map#date) | dc | date |  |
 | [Date (ISO 8601)](http://digital.lib.uh.edu/about/metadata#DateISO) | [Date](https://uhlibraries-digital.github.io/bcdams-map#date) | dc | date |  |
 | [Description](http://digital.lib.uh.edu/about/metadata#Description) | [Description](https://uhlibraries-digital.github.io/bcdams-map#description) | dcterms | description |  |
