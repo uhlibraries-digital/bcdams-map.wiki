@@ -25,7 +25,7 @@
 | Topical Subject | [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | subject/topic |
 | Geographic Subject | [Place](https://uhlibraries-digital.github.io/bcdams-map#spatial) | subject/geographic |
 | Temporal Subject | [Time Period](https://uhlibraries-digital.github.io/bcdams-map#temporal) | subject/temporal |
-| Terms of Use | [Rights](https://uhlibraries-digital.github.io/bcdams-map#rights) | accessCondition@type="use and reproduction" |
+| Terms of Use | **[Rights](https://uhlibraries-digital.github.io/bcdams-map#rights)** | accessCondition@type="use and reproduction" |
 | Table of Contents | Description? | tableOfContents |
 | Note | [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | note |
 
