@@ -27,7 +27,10 @@
 | Temporal Subject | [Time Period](https://uhlibraries-digital.github.io/bcdams-map#temporal) | subject/temporal |
 | Terms of Use | **[Rights](https://uhlibraries-digital.github.io/bcdams-map#rights)** | accessCondition@type="use and reproduction" |
 | Table of Contents | Description? | tableOfContents |
-| Note | [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | note |
+| Note, Note Type = general | [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | note@type="general" |
+| Note, Note Type = collection | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | note@type="collection" |
+| Note, Note Type = preservation location | [Preservation Location](https://uhlibraries-digital.github.io/bcdams-map#source) | note@type="preservation location" |
+| Note, Note Type = donor | [Donor](https://uhlibraries-digital.github.io/bcdams-map#donor) | note@type="donor" |
 
 ## Administrative Fields
 
