@@ -6,10 +6,8 @@
 
 | Avalon Label | BCDAMS Field | MODS mapping |
 |------------|--------------|---------------|
-| Bibliographic ID Label |  |  |
-| Bibliographic ID |  |  |
-| Other Identifier Type |  | relatedItem@type="original"/identifier@type |
-| Other Identifier | [Identifier](https://uhlibraries-digital.github.io/bcdams-map#identifier) | relatedItem@type="original"/identifier |
+| Other Identifier, Other Identifier Type = other | [Identifier](https://uhlibraries-digital.github.io/bcdams-map#identifier)  | relatedItem@type="original"/identifier@type="other" |
+| Other Identifier, Other Identifier Type = preservation location | [Preservation Location](https://uhlibraries-digital.github.io/bcdams-map#source) | relatedItem@type="original"/identifier@type="preservation location" |
 | **Title** | **[Title](https://uhlibraries-digital.github.io/bcdams-map#title)** | titleInfo/title |
 | Creator | [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | name@usage="primary"/namePart (role/roleTerm set to "Creator") |
 | Contributor | [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | name/namePart (role/roleTerm set to "Contributor") |
@@ -19,7 +17,7 @@
 | **Date Issued**| [Date](https://uhlibraries-digital.github.io/bcdams-map#date) | originInfo/dateIssued@encoding=”edtf” |
 | Abstract | [Description](https://uhlibraries-digital.github.io/bcdams-map#description) | abstract |
 | Language | [Language](https://uhlibraries-digital.github.io/bcdams-map#language) | language/languageTerm |
-| Physical Description |  | relatedItem@type="original"/physicalDescription/extent; original carrier |
+| Physical Description | [Extent](https://uhlibraries-digital.github.io/bcdams-map/#extent) | relatedItem@type="original"/physicalDescription/extent; original carrier |
 | Related Item Label |  | relatedItem@displayLabel |
 | Related Item URL |  | relatedItem@displayLabel/location/url |
 | Topical Subject | [Subject](https://uhlibraries-digital.github.io/bcdams-map#subject) | subject/topic |
@@ -28,8 +26,6 @@
 | Terms of Use | **[Rights](https://uhlibraries-digital.github.io/bcdams-map#rights)** | accessCondition@type="use and reproduction" |
 | Table of Contents | _N/A_ | tableOfContents |
 | Note, Note Type = general | [Note](https://uhlibraries-digital.github.io/bcdams-map#note) | note@type="general" |
-| Note, Note Type = collection | [Collection](https://uhlibraries-digital.github.io/bcdams-map#isPartOf) | note@type="collection" |
-| Note, Note Type = preservation location | [Preservation Location](https://uhlibraries-digital.github.io/bcdams-map#source) | note@type="preservation location" |
 | Note, Note Type = donor | [Donor](https://uhlibraries-digital.github.io/bcdams-map#donor) | note@type="donor" |
 
 ## Administrative Fields
