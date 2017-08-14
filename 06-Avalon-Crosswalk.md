@@ -8,6 +8,7 @@
 |------------|--------------|---------------|
 | Other Identifier, Other Identifier Type = other | [Identifier](https://uhlibraries-digital.github.io/bcdams-map#identifier)  | relatedItem@type="original"/identifier@type="other" |
 | Other Identifier, Other Identifier Type = preservation location | [Preservation Location](https://uhlibraries-digital.github.io/bcdams-map#source) | relatedItem@type="original"/identifier@type="preservation location" |
+| Other Identifier, Other Identifier Type = aspace uri | [ArchivesSpace URI](https://uhlibraries-digital.github.io/bcdams-map/#aSpaceUri) | relatedItem@type="original"/identifier@type="aspace uri" |
 | **Title** | **[Title](https://uhlibraries-digital.github.io/bcdams-map#title)** | titleInfo/title |
 | Creator | [Creator](https://uhlibraries-digital.github.io/bcdams-map#creator) | name@usage="primary"/namePart (role/roleTerm set to "Creator") |
 | Contributor | [Contributor](https://uhlibraries-digital.github.io/bcdams-map#contributor) | name/namePart (role/roleTerm set to "Contributor") |
